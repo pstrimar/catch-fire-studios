@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catch Fire Studios</title>
+<meta name="description" content="Catch Fire Studios makes games and focused, well-tested tools for Unity 6.">
+<meta property="og:title" content="Catch Fire Studios">
+<meta property="og:description" content="Games and focused, well-tested tools for Unity 6.">
+<meta property="og:image" content="banner.png">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#120d0b; --panel:#1d1512; --line:#33241c; --text:#f3ebe4; --muted:#b9a698; --accent:#ff9a1f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(circle at 50% 0,#3a1f12,var(--bg) 60%) no-repeat var(--bg); color:var(--text);
+         font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:72px 24px 48px; }
+  header { text-align:center; margin-bottom:64px; }
+  header img { width:120px; height:120px; }
+  h1 { font-size:clamp(40px,8vw,64px); line-height:1.05; margin:16px 0 12px; letter-spacing:-1px; }
+  h1 span { color:var(--accent); }
+  .tagline { font-size:20px; color:var(--muted); margin:0; }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:2px; color:var(--accent); margin:48px 0 16px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .card h3 { margin:0 0 6px; font-size:19px; }
+  .card p { margin:0; color:var(--muted); font-size:15.5px; }
+  .status { display:inline-block; margin-top:12px; font-size:13px; color:var(--accent); border:1px solid var(--line); border-radius:99px; padding:2px 10px; }
+  a { color:var(--accent); }
+  footer { margin-top:72px; padding-top:24px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; text-align:center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="flame.svg" alt="">
+    <h1>Catch Fire <span>Studios</span></h1>
+    <p class="tagline">Games, and the tools we build to make them.</p>
+  </header>
+
+  <section>
+    <h2>Tools for Unity</h2>
+    <p>Systems and tools for Unity 6 that do one job well. Every package ships with full C# source, automated tests, clear documentation and demo scenes you can take apart.</p>
+    <div class="cards">
+      <div class="card"><h3>Surface cleaning</h3><p>Paint dirt off any mesh, static or animated, and track how clean it is.</p><span class="status">In development</span></div>
+      <div class="card"><h3>Factory framework</h3><p>Deterministic belts, machines and recipes built to run at scale.</p><span class="status">In development</span></div>
+      <div class="card"><h3>Accessibility toolkit</h3><p>Subtitles, colour options and settings your players can rely on.</p><span class="status">In development</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Games</h2>
+    <p>Our own games are in development. News will appear here first.</p>
+  </section>
+
+  <section>
+    <h2>Support</h2>
+    <p>Bought one of our tools and need help? Reach us through the <a href="https://assetstore.unity.com/publishers/170726">Catch Fire Studios page on the Unity Asset Store</a>.</p>
+  </section>
+
+  <footer>&copy; 2026 Catch Fire Studios</footer>
+</main>
+</body>
+</html>
